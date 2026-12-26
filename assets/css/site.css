@@ -357,9 +357,9 @@ html[dir="rtl"] .problem a::after{content:" ←"}
 html[dir="rtl"] .problem a:hover::after{transform:translateX(-3px)}
 
 /* ---------- founder ---------- */
-.founder{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:center;background:var(--cream-2);
+.founder{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:start;background:var(--cream-2);
   border:1px solid var(--line);border-radius:22px;padding:34px}
-.founder-photo{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.founder-photo{margin:0;align-self:start;position:sticky;top:92px;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
 .founder-photo img{width:100%;height:auto;display:block}
 .founder h2{margin-top:10px}
 .founder-bio{color:var(--muted);font-size:calc(var(--fs-17) * var(--font-scale));line-height:var(--lh-body);margin-top:14px}
