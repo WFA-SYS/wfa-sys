@@ -50,7 +50,7 @@
            'Topic: ' + topic, '', msg]
         : ['الاسم: ' + name, 'الشركة: ' + (company || '-'), 'الهاتف: ' + (phone || '-'),
            'الموضوع: ' + topic, '', msg]).join('\n');
-      var href = 'mailto:wfa.sys.solutions@gmail.com'
+      var href = 'mailto:wael.badawy.aly@gmail.com'
         + '?subject=' + encodeURIComponent((EN ? 'Website enquiry — ' : 'استفسار من الموقع — ') + (topic || '') + (name ? ' — ' + name : ''))
         + '&body=' + encodeURIComponent(body);
       window.location.href = href;
@@ -74,7 +74,7 @@
            'Best time: ' + (time || '-')]
         : ['طلب مكالمة ١٥ دقيقة', '', 'الاسم: ' + name, 'الموبايل: ' + phone,
            'الوقت المناسب: ' + (time || '-')]).join('\n');
-      var href = 'mailto:wfa.sys.solutions@gmail.com'
+      var href = 'mailto:wael.badawy.aly@gmail.com'
         + '?subject=' + encodeURIComponent((EN ? '15-minute call request — ' : 'طلب مكالمة ١٥ دقيقة — ') + name)
         + '&body=' + encodeURIComponent(body);
       window.location.href = href;
