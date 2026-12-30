@@ -379,3 +379,30 @@ html[dir="rtl"] .problem a:hover::after{transform:translateX(-3px)}
 .book ul.bk li{position:relative;padding-inline-start:22px;color:var(--ink-2);font-size:calc(var(--fs-15_5) * var(--font-scale))}
 .book ul.bk li::before{content:"";position:absolute;inset-inline-start:2px;top:12px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
 @media (max-width:900px){.book{grid-template-columns:1fr;gap:22px;padding:22px}}
+
+/* ---------- mobile language switch ---------- */
+@media (max-width:980px){
+  .site-head .wrap{gap:12px}
+  .site-head .wrap>.lang{
+    box-sizing:border-box;
+    display:inline-flex;
+    flex:0 0 auto;
+    align-items:center;
+    justify-content:center;
+    gap:5px;
+    min-width:52px;
+    height:44px;
+    padding:0 6px;
+    border:1px solid var(--line);
+    border-radius:10px;
+    color:var(--ink);
+    font-size:12px;
+    font-weight:var(--fw-bold);
+    line-height:1;
+    white-space:nowrap;
+  }
+  .site-head .wrap>.lang .ico-globe{display:block;width:18px;height:18px;flex:0 0 18px}
+  .site-head .wrap>.lang .lang-ar{font-size:0}
+  .site-head .wrap>.lang .lang-ar::after{content:"العربية";font-size:12px}
+  html[lang="ar"] .site-head .wrap>.lang::after{content:"EN";font-size:12px}
+}
