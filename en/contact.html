@@ -35,7 +35,7 @@
       <h1>Talk to us</h1>
       <p>Tell us where your company stands in a short message. We reply with an initial assessment of what the work needs — before any commitment.</p>
       <div class="hero-actions">
-        <a class="btn btn-gold" href="mailto:wael.badawy.aly@gmail.com">Email us</a>
+        <a class="btn btn-gold" href="mailto:wfa.sys.solutions@gmail.com">Email us</a>
         <a class="btn btn-ghost" href="#book">Book a free 15-minute call</a>
         <a class="btn btn-ghost" href="services.html">See services</a>
       </div>
@@ -49,7 +49,7 @@
     <div class="contact-grid">
       <div>
         <div class="info-card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" class=""><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg></div>
-          <div><b>Email</b><a href="mailto:wael.badawy.aly@gmail.com">wael.badawy.aly@gmail.com</a></div></div>
+          <div><b>Email</b><a href="mailto:wfa.sys.solutions@gmail.com">wfa.sys.solutions@gmail.com</a> <button type="button" class="copy-btn" data-copy="wfa.sys.solutions@gmail.com">Copy</button></div></div>
         <div class="info-card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" class=""><path d="M12 21s7-6.3 7-11a7 7 0 10-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
           <div><b>Office</b><span>El Shorouk City — Cairo, Egypt</span></div></div>
         <div class="info-card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" class=""><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
@@ -59,7 +59,11 @@
             <a href="https://www.youtube.com/@wfa-sys" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/company/wfa-sys/" target="_blank" rel="noopener">LinkedIn</a><a href="https://t.me/WFA_SYS" target="_blank" rel="noopener">Telegram</a><a href="https://whatsapp.com/channel/0029VbED7FICsU9VuCyc1q01" target="_blank" rel="noopener">WhatsApp channel</a><a href="https://x.com/wfa27sys" target="_blank" rel="noopener">X</a><a href="https://www.tiktok.com/@wfasys" target="_blank" rel="noopener">TikTok</a><a href="https://github.com/WFA-SYS" target="_blank" rel="noopener">GitHub</a><a href="https://www.facebook.com/wfa.sys.2027" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/wfa27sys/" target="_blank" rel="noopener">Instagram</a></span></div></div>
       </div>
       <div>
-        <form class="contact" id="contact-form" novalidate>
+        <form class="contact" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+          <input type="hidden" name="access_key" value="a98ffde7-c850-4bd4-9382-bdddf08a1f2b">
+          <input type="hidden" name="subject" value="Website enquiry — WFA-SYS">
+          <input type="hidden" name="from_name" value="WFA-SYS Website">
+          <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="field"><label for="name">Name</label>
             <input id="name" name="name" type="text" autocomplete="name" required></div>
           <div class="field"><label for="company">Company</label>
@@ -80,7 +84,9 @@
           <div class="field"><label for="msg">Message</label>
             <textarea id="msg" name="msg" required placeholder="Briefly: what the business does, how many people work in finance, and the problem you notice most in the numbers."></textarea></div>
           <button class="btn btn-gold" type="submit" style="width:100%">Send message</button>
-          <p class="form-note">The message opens in your email app, ready to send to wael.badawy.aly@gmail.com — nothing is stored on this site.</p>
+          <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+          <p class="form-note">The message is sent directly to wfa.sys.solutions@gmail.com — nothing is stored on this site.</p>
+          <div class="email-line"><span>Or email us at</span> <a href="mailto:wfa.sys.solutions@gmail.com" dir="ltr">wfa.sys.solutions@gmail.com</a> <button type="button" class="copy-btn" data-copy="wfa.sys.solutions@gmail.com">Copy</button></div>
         </form>
       </div>
     </div>
@@ -106,7 +112,11 @@
           <li>If you want it in writing, a proposal follows the call.</li>
         </ul>
       </div>
-      <form class="contact" id="book-form" novalidate>
+      <form class="contact" id="book-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+        <input type="hidden" name="access_key" value="a98ffde7-c850-4bd4-9382-bdddf08a1f2b">
+        <input type="hidden" name="subject" value="15-minute call request — WFA-SYS website">
+        <input type="hidden" name="from_name" value="WFA-SYS Website">
+        <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="field"><label for="b-name">Name</label>
           <input id="b-name" name="b-name" type="text" autocomplete="name" required></div>
         <div class="field"><label for="b-phone">Mobile number</label>
@@ -114,7 +124,9 @@
         <div class="field"><label for="b-time">Best time to call (optional)</label>
           <input id="b-time" name="b-time" type="text" placeholder="e.g. any weekday, 10am to 1pm"></div>
         <button class="btn btn-gold" type="submit" style="width:100%">Book the call</button>
-        <p class="form-note">The request opens in your email app, ready to send to wael.badawy.aly@gmail.com — nothing is stored on the site.</p>
+        <p class="form-status" id="book-status" role="status" aria-live="polite"></p>
+        <p class="form-note">The request is sent directly to wfa.sys.solutions@gmail.com — nothing is stored on the site.</p>
+        <div class="email-line"><span>Or email us at</span> <a href="mailto:wfa.sys.solutions@gmail.com" dir="ltr">wfa.sys.solutions@gmail.com</a> <button type="button" class="copy-btn" data-copy="wfa.sys.solutions@gmail.com">Copy</button></div>
       </form>
     </div>
   </div>
@@ -124,7 +136,7 @@
   <div class="wrap">
     <h2>Prefer to write to us directly?</h2>
     <p>Send a short message about your company, and we will reply during office hours.</p>
-    <a class="btn btn-gold" href="mailto:wael.badawy.aly@gmail.com">Email us</a>
+    <a class="btn btn-gold" href="mailto:wfa.sys.solutions@gmail.com">Email us</a>
     <a class="btn btn-ghost" href="#book">Book a free 15-minute call</a>
   </div>
 </section>
@@ -141,7 +153,7 @@
       </div>
       <div><h4>Pages</h4><a href="index.html">Home</a><br><a href="services.html">Services</a><br><a href="program.html">Software</a><br><a href="learning.html">Learning</a><br><a href="contact.html">Contact</a><br></div>
       <div><h4>Contact</h4>
-        <a href="mailto:wael.badawy.aly@gmail.com">wael.badawy.aly@gmail.com</a><br>
+        <a href="mailto:wfa.sys.solutions@gmail.com">wfa.sys.solutions@gmail.com</a> <button type="button" class="copy-btn" data-copy="wfa.sys.solutions@gmail.com">Copy</button><br>
         <a href="contact.html">El Shorouk City — Cairo, Egypt</a>
       </div>
       <div><h4>Platforms</h4>
