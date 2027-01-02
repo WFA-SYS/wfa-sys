@@ -411,3 +411,13 @@ html[dir="rtl"] .problem a:hover::after{transform:translateX(-3px)}
   .site-head .wrap>.lang .lang-ar::after{content:"العربية";font-size:12px}
   html[lang="ar"] .site-head .wrap>.lang::after{content:"EN";font-size:12px}
 }
+
+/* form status + copyable email */
+.form-status{font-size:calc(var(--fs-14) * var(--font-scale));margin-top:10px;font-weight:var(--fw-bold)}
+.form-status.ok{color:#1b7a3d}
+.form-status.err{color:#b3261e}
+.email-line{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;font-size:calc(var(--fs-14) * var(--font-scale));color:var(--muted)}
+.email-line a{color:var(--ink);text-decoration:underline;word-break:break-all}
+.copy-btn{font-family:inherit;font-size:calc(var(--fs-13) * var(--font-scale));font-weight:var(--fw-bold);padding:3px 10px;border:1px solid var(--line);border-radius:8px;background:var(--cream);color:var(--ink);cursor:pointer;line-height:1.6}
+.copy-btn:hover{border-color:var(--gold)}
+.copy-btn.copied{border-color:var(--gold);color:var(--gold-dark)}
